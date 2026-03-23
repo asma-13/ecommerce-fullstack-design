@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: usmart-ecommerce
+    env: node
+    buildCommand: "cd client && npm install && npm run build && cd ../server && npm install"
+    startCommand: "cd server && node index.js"
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: MONGODB_URI
+        sync: false # User must provide this in the Render dashboard

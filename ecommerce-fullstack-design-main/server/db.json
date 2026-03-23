@@ -1,0 +1,602 @@
+{
+  "products": [
+    {
+      "id": "49d37480-e027-4a5c-b392-6a787f7122ec",
+      "name": "Canon Camera EOS 2000, Black 10x zoom",
+      "price": 998,
+      "originalPrice": 1128,
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400",
+      "description": "Professional DSLR camera with 10x optical zoom, perfect for photography enthusiasts. Features 24.1 MP sensor, Full HD video, WiFi and NFC connectivity.",
+      "category": "electronics",
+      "stock": 50,
+      "brand": "Canon",
+      "rating": 7.5,
+      "orders": 154,
+      "freeShipping": true
+    },
+    {
+      "id": "9af76325-48c7-47b9-ade1-9b6cb92a0a7a",
+      "name": "GoPro HERO6 4K Action Camera - Black",
+      "price": 449.99,
+      "originalPrice": 528,
+      "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400",
+      "description": "Rugged waterproof action camera with 4K60 video, voice control, and advanced image stabilization. Perfect for extreme sports.",
+      "category": "electronics",
+      "stock": 35,
+      "brand": "GoPro",
+      "rating": 8.2,
+      "orders": 312,
+      "freeShipping": true
+    },
+    {
+      "id": "c97ef5b9-25f9-4750-a83e-f0fd6a53cefb",
+      "name": "MacBook Pro 14-inch Laptop Silver",
+      "price": 1999,
+      "originalPrice": 2199,
+      "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400",
+      "description": "Apple M2 Pro chip with 12-core CPU, 19-core GPU, 16GB unified memory, 512GB SSD. Liquid Retina XDR display.",
+      "category": "electronics",
+      "stock": 25,
+      "brand": "Apple",
+      "rating": 9.2,
+      "orders": 780,
+      "freeShipping": true
+    },
+    {
+      "id": "20d42c7d-c3d1-4582-b400-c6f9a8d53d31",
+      "name": "Samsung Galaxy Watch5 Pro",
+      "price": 449.99,
+      "originalPrice": 499.99,
+      "image": "https://images.unsplash.com/photo-1546868871-af0de0ae72be?w=400",
+      "description": "Advanced GPS smartwatch with body composition analysis, sleep coaching, and durable titanium case. 80-hour battery life.",
+      "category": "electronics",
+      "stock": 40,
+      "brand": "Samsung",
+      "rating": 8,
+      "orders": 425,
+      "freeShipping": true
+    },
+    {
+      "id": "11198fe1-aa1c-4aa8-b899-f2c1354db1fc",
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "price": 348,
+      "originalPrice": 399.99,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400",
+      "description": "Industry-leading noise canceling with Auto NC Optimizer. Crystal clear hands-free calling. 30-hour battery life.",
+      "category": "electronics",
+      "stock": 120,
+      "brand": "Sony",
+      "rating": 9,
+      "orders": 1250,
+      "freeShipping": true
+    },
+    {
+      "id": "d4ecd472-811e-4bd6-a94a-0ef0f96ad40b",
+      "name": "iPad Air 10.9-inch Wi-Fi 256GB",
+      "price": 749,
+      "originalPrice": 799,
+      "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400",
+      "description": "Powered by M1 chip. 10.9-inch Liquid Retina display with True Tone. Touch ID for secure authentication.",
+      "category": "electronics",
+      "stock": 60,
+      "brand": "Apple",
+      "rating": 8.8,
+      "orders": 630,
+      "freeShipping": true
+    },
+    {
+      "id": "961a0ae2-6180-48d4-8e0b-7e824561f0b3",
+      "name": "Samsung 65-inch 4K Smart TV QLED",
+      "price": 1299.99,
+      "originalPrice": 1499.99,
+      "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400",
+      "description": "Quantum Dot technology with 100% Color Volume. Object Tracking Sound. Smart TV with built-in voice assistants.",
+      "category": "electronics",
+      "stock": 15,
+      "brand": "Samsung",
+      "rating": 8.5,
+      "orders": 210,
+      "freeShipping": true
+    },
+    {
+      "id": "ccaf82d2-0b69-44b2-96d7-a4771a82a838",
+      "name": "JBL Flip 6 Portable Bluetooth Speaker",
+      "price": 129.95,
+      "originalPrice": null,
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400",
+      "description": "Bold sound with JBL Original Pro Sound. IP67 waterproof and dustproof. 12 hours of playtime. PartyBoost enabled.",
+      "category": "electronics",
+      "stock": 200,
+      "brand": "JBL",
+      "rating": 8.3,
+      "orders": 890,
+      "freeShipping": false
+    },
+    {
+      "id": "74a6b127-21fa-49e4-9359-9add2998f518",
+      "name": "Classic Cotton T-Shirt Multi-Pack (3 pcs)",
+      "price": 29.99,
+      "originalPrice": 45,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400",
+      "description": "Premium 100% organic cotton t-shirts in black, white, and grey. Comfortable regular fit for everyday wear.",
+      "category": "clothes",
+      "stock": 300,
+      "brand": "Calvin Klein",
+      "rating": 7.5,
+      "orders": 2100,
+      "freeShipping": false
+    },
+    {
+      "id": "36175736-b0f6-4da7-b35e-df4edfcc03af",
+      "name": "Slim Fit Denim Jeans - Blue Wash",
+      "price": 59.99,
+      "originalPrice": 79.99,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400",
+      "description": "Classic slim fit jeans in medium blue wash. 98% cotton, 2% elastane for comfortable stretch. Five-pocket styling.",
+      "category": "clothes",
+      "stock": 150,
+      "brand": "Levi's",
+      "rating": 8,
+      "orders": 1800,
+      "freeShipping": false
+    },
+    {
+      "id": "6cbc059e-75f1-4e96-8f49-6e61b953cc3e",
+      "name": "Wool Blend Winter Overcoat - Charcoal",
+      "price": 189,
+      "originalPrice": 249,
+      "image": "https://images.unsplash.com/photo-1544923246-77307dd270ce?w=400",
+      "description": "Luxuriously warm wool-blend overcoat with notch lapel. Fully lined interior. Perfect for business and formal occasions.",
+      "category": "clothes",
+      "stock": 45,
+      "brand": "Hugo Boss",
+      "rating": 8.5,
+      "orders": 340,
+      "freeShipping": true
+    },
+    {
+      "id": "813806ab-1124-4751-8597-b98307ee1f48",
+      "name": "Nike Air Max 270 Running Shoes",
+      "price": 150,
+      "originalPrice": null,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400",
+      "description": "Lightweight mesh upper with foam midsole featuring the tallest Air unit yet. Rubber outsole for durable traction.",
+      "category": "clothes",
+      "stock": 80,
+      "brand": "Nike",
+      "rating": 8.8,
+      "orders": 3200,
+      "freeShipping": true
+    },
+    {
+      "id": "806a5e20-7ef3-4779-a71f-f90105c49574",
+      "name": "Adidas Ultraboost Light Sneakers",
+      "price": 190,
+      "originalPrice": 230,
+      "image": "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=400",
+      "description": "The lightest Ultraboost ever. BOOST midsole cushioning and Continental Rubber outsole. Knit upper from recycled materials.",
+      "category": "clothes",
+      "stock": 65,
+      "brand": "Adidas",
+      "rating": 9,
+      "orders": 2800,
+      "freeShipping": true
+    },
+    {
+      "id": "3296e8e2-dda7-4aaf-8d0b-2dc0d4cfcfc4",
+      "name": "Elegant Summer Floral Dress",
+      "price": 49.99,
+      "originalPrice": 69.99,
+      "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=400",
+      "description": "Beautiful floral print midi dress with V-neck and flutter sleeves. Lightweight and breathable fabric perfect for summer.",
+      "category": "clothes",
+      "stock": 100,
+      "brand": "Zara",
+      "rating": 7.8,
+      "orders": 560,
+      "freeShipping": false
+    },
+    {
+      "id": "7e6f2d8a-d2a0-4d32-99bf-fa651215cba7",
+      "name": "Canvas Travel Duffel Bag - Navy",
+      "price": 79.99,
+      "originalPrice": null,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+      "description": "Durable waxed canvas duffel with leather trim. Spacious main compartment, shoe pocket, and adjustable shoulder strap.",
+      "category": "bags",
+      "stock": 60,
+      "brand": "Herschel",
+      "rating": 7.5,
+      "orders": 420,
+      "freeShipping": false
+    },
+    {
+      "id": "fd91f57b-8bbf-4187-9beb-32388b10405e",
+      "name": "Anti-Theft Laptop Backpack USB Port",
+      "price": 45.99,
+      "originalPrice": 59.99,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400",
+      "description": "Water-resistant backpack with hidden zipper, USB charging port, fits 15.6-inch laptop. Padded back panel for comfort.",
+      "category": "bags",
+      "stock": 140,
+      "brand": "Samsonite",
+      "rating": 8.2,
+      "orders": 1540,
+      "freeShipping": true
+    },
+    {
+      "id": "461e355e-650d-4bf9-aca1-5e80432b4ef7",
+      "name": "Leather Messenger Bag for Men",
+      "price": 129,
+      "originalPrice": 159,
+      "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400",
+      "description": "Full grain leather messenger bag with padded laptop sleeve. Adjustable strap, multiple organizer pockets. Vintage brown.",
+      "category": "bags",
+      "stock": 35,
+      "brand": "Fossil",
+      "rating": 8.6,
+      "orders": 280,
+      "freeShipping": true
+    },
+    {
+      "id": "38644d55-1446-4ba8-9ff2-e8483e5193e2",
+      "name": "Designer Tote Handbag - Rose Gold",
+      "price": 89.99,
+      "originalPrice": 120,
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400",
+      "description": "Elegant faux leather tote with gold hardware. Spacious interior with zipper pocket. Includes detachable crossbody strap.",
+      "category": "bags",
+      "stock": 70,
+      "brand": "Michael Kors",
+      "rating": 7.8,
+      "orders": 690,
+      "freeShipping": false
+    },
+    {
+      "id": "ba595c2e-3b5a-4597-9189-2aeca186c91b",
+      "name": "Premium Leather Bifold Wallet",
+      "price": 49.99,
+      "originalPrice": null,
+      "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400",
+      "description": "Handcrafted genuine leather wallet with RFID blocking. 8 card slots, 2 bill compartments, and ID window.",
+      "category": "accessories",
+      "stock": 90,
+      "brand": "Tommy Hilfiger",
+      "rating": 7.5,
+      "orders": 810,
+      "freeShipping": false
+    },
+    {
+      "id": "4a2c3e84-1289-4445-b61b-6a23341869a6",
+      "name": "Ray-Ban Aviator Classic Sunglasses",
+      "price": 163,
+      "originalPrice": 180,
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400",
+      "description": "Iconic aviator shape with gold metal frame and green G-15 lenses. 100% UV protection. Includes case and cleaning cloth.",
+      "category": "accessories",
+      "stock": 55,
+      "brand": "Ray-Ban",
+      "rating": 8.8,
+      "orders": 2400,
+      "freeShipping": true
+    },
+    {
+      "id": "7a938850-1eec-4145-92c8-aa40d8d61c2f",
+      "name": "Genuine Leather Belt - Brown",
+      "price": 34.99,
+      "originalPrice": 49.99,
+      "image": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=400",
+      "description": "Full grain Italian leather dress belt with brushed nickel buckle. 1.25 inch width. Available in sizes 30-44.",
+      "category": "accessories",
+      "stock": 120,
+      "brand": "Ralph Lauren",
+      "rating": 7.8,
+      "orders": 980,
+      "freeShipping": false
+    },
+    {
+      "id": "ae5738b3-cecc-4858-b321-03e021a2dca2",
+      "name": "Casio G-Shock Digital Watch Black",
+      "price": 99.99,
+      "originalPrice": 120,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400",
+      "description": "Shock-resistant with 200M water resistance. Auto LED backlight, world time, 5 alarms, 1/100 second stopwatch.",
+      "category": "accessories",
+      "stock": 85,
+      "brand": "Casio",
+      "rating": 8.5,
+      "orders": 3100,
+      "freeShipping": true
+    },
+    {
+      "id": "9b0a0c0e-c869-4cab-828d-84cd70e5e0e4",
+      "name": "Smart LED Desk Lamp with Wireless Charging",
+      "price": 59.99,
+      "originalPrice": 79.99,
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400",
+      "description": "Touch-controlled LED desk lamp with 5 brightness levels and 3 color temperatures. Built-in Qi wireless charging pad.",
+      "category": "home",
+      "stock": 75,
+      "brand": "Philips",
+      "rating": 8,
+      "orders": 430,
+      "freeShipping": false
+    },
+    {
+      "id": "f73ba3f2-dcd1-407b-8b27-b7052a029943",
+      "name": "Instant Pot Duo 7-in-1 Electric Pressure Cooker",
+      "price": 89.95,
+      "originalPrice": 119.99,
+      "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400",
+      "description": "7-in-1 multi-use programmable pressure cooker, slow cooker, rice cooker, steamer, sauté pan, yogurt maker, and warmer.",
+      "category": "home",
+      "stock": 40,
+      "brand": "Instant Pot",
+      "rating": 9,
+      "orders": 5600,
+      "freeShipping": true
+    },
+    {
+      "id": "241bc574-a360-46fa-b08f-215c834fdd81",
+      "name": "Minimalist Ceramic Vase Set (3 pcs)",
+      "price": 39.99,
+      "originalPrice": null,
+      "image": "https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=400",
+      "description": "Elegant matte ceramic vases in nordic style. Three different sizes. Perfect for dried flowers and home decor.",
+      "category": "home",
+      "stock": 95,
+      "brand": "West Elm",
+      "rating": 7.2,
+      "orders": 320,
+      "freeShipping": false
+    },
+    {
+      "id": "0804bc36-5ece-43b2-a6ab-010f74c98921",
+      "name": "Memory Foam Ergonomic Office Chair",
+      "price": 299.99,
+      "originalPrice": 399.99,
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400",
+      "description": "High-back mesh office chair with lumbar support and adjustable armrests. 360-degree swivel with smooth-rolling casters.",
+      "category": "home",
+      "stock": 20,
+      "brand": "Herman Miller",
+      "rating": 8.7,
+      "orders": 180,
+      "freeShipping": true
+    },
+    {
+      "id": "29399b0f-05c3-4530-9014-f69f89bdef88",
+      "name": "Premium Yoga Mat Non-Slip 6mm",
+      "price": 34.99,
+      "originalPrice": null,
+      "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400",
+      "description": "Eco-friendly TPE yoga mat with alignment lines. Non-slip surface, moisture-resistant, includes carrying strap.",
+      "category": "sports",
+      "stock": 150,
+      "brand": "Manduka",
+      "rating": 8.2,
+      "orders": 1200,
+      "freeShipping": false
+    },
+    {
+      "id": "ef1ed79a-d279-4ccb-a102-139e332a268d",
+      "name": "Adjustable Dumbbell Set 5-25 lbs",
+      "price": 199.99,
+      "originalPrice": 249.99,
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400",
+      "description": "Space-saving adjustable dumbbells with quick-change weight selector. Replaces 5 sets of weights. Durable steel construction.",
+      "category": "sports",
+      "stock": 30,
+      "brand": "Bowflex",
+      "rating": 8.8,
+      "orders": 670,
+      "freeShipping": true
+    },
+    {
+      "id": "4125dc85-3160-470b-b28b-e6061f735ee9",
+      "name": "Hydro Flask Water Bottle 32 oz Insulated",
+      "price": 44.95,
+      "originalPrice": null,
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400",
+      "description": "Double-wall vacuum insulated stainless steel. Keeps drinks cold 24 hours, hot 12 hours. BPA-free flex cap.",
+      "category": "sports",
+      "stock": 180,
+      "brand": "Hydro Flask",
+      "rating": 8.5,
+      "orders": 4200,
+      "freeShipping": false
+    },
+    {
+      "id": "585c38ca-c4d1-45b3-be2a-972e2a7bea24",
+      "name": "Fitbit Charge 5 Advanced Fitness Tracker",
+      "price": 149.95,
+      "originalPrice": 179.95,
+      "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=400",
+      "description": "Built-in GPS, stress management tools, SpO2, heart rate tracking. 7-day battery. Color touchscreen with always-on display.",
+      "category": "sports",
+      "stock": 55,
+      "brand": "Fitbit",
+      "rating": 8.3,
+      "orders": 1900,
+      "freeShipping": true
+    }
+  ],
+  "users": [
+    {
+      "id": "admin-001",
+      "name": "Admin User",
+      "email": "admin@shop.com",
+      "password": "$2b$10$QJP3OIUvfCEdWVm1GLUIxOJ3koBsE7VteKkDZZ2sBRJwxL.V2ECTK",
+      "role": "admin"
+    },
+    {
+      "id": "user-001",
+      "name": "Usman Sarwar",
+      "email": "user@shop.com",
+      "password": "$2b$10$wtzM9quaxTFL4o/4.UzxWOkhdfn/AHcdydYP5MH3yz4M72ectpOeK",
+      "role": "user"
+    }
+  ],
+  "orders": [
+    {
+      "id": "order-001",
+      "userId": "user-001",
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Canon Camera EOS 2000",
+          "price": 998,
+          "qty": 1,
+          "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400"
+        },
+        {
+          "productId": "prod-2",
+          "name": "Sony WH-1000XM5 Headphones",
+          "price": 348,
+          "qty": 2,
+          "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400"
+        }
+      ],
+      "subtotal": 1694,
+      "tax": 135.52,
+      "total": 1829.52,
+      "shipping": {
+        "name": "Usman Sarwar",
+        "address": "123 Main Street",
+        "city": "New York",
+        "country": "United States",
+        "phone": "+1-555-0101"
+      },
+      "status": "delivered",
+      "createdAt": "2026-03-10T10:30:00Z"
+    },
+    {
+      "id": "order-002",
+      "userId": "user-001",
+      "items": [
+        {
+          "productId": "prod-3",
+          "name": "Nike Air Max 270 Running Shoes",
+          "price": 150,
+          "qty": 1,
+          "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+        }
+      ],
+      "subtotal": 150,
+      "tax": 12,
+      "total": 162,
+      "shipping": {
+        "name": "Usman Sarwar",
+        "address": "123 Main Street",
+        "city": "New York",
+        "country": "United States",
+        "phone": "+1-555-0101"
+      },
+      "status": "shipped",
+      "createdAt": "2026-03-12T14:20:00Z"
+    },
+    {
+      "id": "order-003",
+      "userId": "user-001",
+      "items": [
+        {
+          "productId": "prod-4",
+          "name": "MacBook Pro 14-inch Laptop",
+          "price": 1999,
+          "qty": 1,
+          "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400"
+        },
+        {
+          "productId": "prod-5",
+          "name": "Anti-Theft Laptop Backpack",
+          "price": 45.99,
+          "qty": 1,
+          "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400"
+        },
+        {
+          "productId": "prod-6",
+          "name": "Premium Leather Bifold Wallet",
+          "price": 49.99,
+          "qty": 2,
+          "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=400"
+        }
+      ],
+      "subtotal": 2144.97,
+      "tax": 171.6,
+      "total": 2316.57,
+      "shipping": {
+        "name": "Usman Sarwar",
+        "address": "123 Main Street",
+        "city": "New York",
+        "country": "United States",
+        "phone": "+1-555-0101"
+      },
+      "status": "pending",
+      "createdAt": "2026-03-14T09:15:00Z"
+    },
+    {
+      "id": "order-004",
+      "userId": "admin-001",
+      "items": [
+        {
+          "productId": "prod-7",
+          "name": "Instant Pot Duo 7-in-1",
+          "price": 89.95,
+          "qty": 1,
+          "image": "https://images.unsplash.com/photo-1585515320310-259814833e62?w=400"
+        },
+        {
+          "productId": "prod-8",
+          "name": "Smart LED Desk Lamp",
+          "price": 59.99,
+          "qty": 2,
+          "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400"
+        }
+      ],
+      "subtotal": 209.93,
+      "tax": 16.79,
+      "total": 226.72,
+      "shipping": {
+        "name": "Admin User",
+        "address": "456 Admin Blvd",
+        "city": "San Francisco",
+        "country": "United States",
+        "phone": "+1-555-0200"
+      },
+      "status": "delivered",
+      "createdAt": "2026-03-08T16:45:00Z"
+    },
+    {
+      "id": "order-005",
+      "userId": "admin-001",
+      "items": [
+        {
+          "productId": "prod-9",
+          "name": "Adjustable Dumbbell Set",
+          "price": 199.99,
+          "qty": 1,
+          "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400"
+        },
+        {
+          "productId": "prod-10",
+          "name": "Premium Yoga Mat Non-Slip",
+          "price": 34.99,
+          "qty": 2,
+          "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=400"
+        }
+      ],
+      "subtotal": 269.97,
+      "tax": 21.6,
+      "total": 291.57,
+      "shipping": {
+        "name": "Admin User",
+        "address": "456 Admin Blvd",
+        "city": "San Francisco",
+        "country": "United States",
+        "phone": "+1-555-0200"
+      },
+      "status": "shipped",
+      "createdAt": "2026-03-13T11:30:00Z"
+    }
+  ]
+}
